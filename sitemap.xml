@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+    <!-- Page d'accueil -->
+    <url>
+        <loc>https://isaoraosteo.fr/</loc>
+        <lastmod>2025-06-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Page Ostéopathie -->
+    <url>
+        <loc>https://isaoraosteo.fr/osteopathie.html</loc>
+        <lastmod>2025-06-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Page Mon Parcours -->
+    <url>
+        <loc>https://isaoraosteo.fr/mon-parcours.html</loc>
+        <lastmod>2025-06-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Page Consultation -->
+    <url>
+        <loc>https://isaoraosteo.fr/consultation.html</loc>
+        <lastmod>2025-06-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Page Contact -->
+    <url>
+        <loc>https://isaoraosteo.fr/contact.html</loc>
+        <lastmod>2025-06-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Page Mentions Légales -->
+    <url>
+        <loc>https://isaoraosteo.fr/mentions_legales.html</loc>
+        <lastmod>2023-11-15</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+    </url>
+
+</urlset>

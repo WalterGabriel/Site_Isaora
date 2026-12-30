@@ -1,0 +1,35 @@
+# robots.txt pour https://isaoraosteo.fr
+# Dernière mise à jour : 2025
+
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /js/
+Allow: /styles/
+
+# Bloquer les fichiers de sauvegarde et développement
+Disallow: /index bkp.html
+Disallow: /*.tmp$
+Disallow: /*.bak$
+Disallow: /*.log$
+
+# Bloquer les répertoires sensibles
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /temp/
+
+# Spécifications pour les moteurs de recherche majeurs
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Crawl-delay pour éviter la surcharge
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://isaoraosteo.fr/sitemap.xml

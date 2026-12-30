@@ -12,6 +12,11 @@
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 :root {
   font-family: "Montserrat", sans-serif;
   font-weight: 400;
@@ -24,6 +29,11 @@
 
 .material-symbols-rounded {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
+}
+
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
 }
 
 .header_infos_box {
@@ -64,6 +74,11 @@
 
 .material-symbols-rounded {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
+}
+
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
 }
 
 header {
@@ -323,6 +338,11 @@ header .header_nav--active ul li a:hover {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 .hero_container {
   display: flex;
   flex-wrap: wrap;
@@ -356,8 +376,7 @@ header .header_nav--active ul li a:hover {
   font-size: 16px;
   color: #3f3f3f;
   margin: 0 0 2rem 0;
-  -webkit-hyphens: auto;
-          hyphens: auto;
+  hyphens: auto;
 }
 .hero_container .hero_description .hero_primary-button {
   font-weight: 500;
@@ -538,6 +557,11 @@ header .header_nav--active ul li a:hover {
 
 .material-symbols-rounded {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
+}
+
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
 }
 
 .header_infos_box ul {
@@ -782,6 +806,11 @@ header .header_nav--active ul li a:hover {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 footer {
   display: block;
   text-align: center;
@@ -810,6 +839,11 @@ footer p a {
 
 .material-symbols-rounded {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
+}
+
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
 }
 
 .motifs_container {
@@ -1179,6 +1213,11 @@ footer p a {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 .cabinet_section {
   background-color: #995c54;
   color: #fff;
@@ -1221,8 +1260,7 @@ footer p a {
   font-size: 24px;
 }
 .cabinet_section .cabinet_container .cabinet_slide .cabinet_slide_texte {
-  -webkit-hyphens: auto;
-          hyphens: auto;
+  hyphens: auto;
   width: 50%;
   padding: 0 6px;
   margin: 0.5rem 0;
@@ -1278,8 +1316,7 @@ footer p a {
     font-size: 36px;
   }
   .cabinet_section .cabinet_container .cabinet_slide .cabinet_slide_texte {
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     width: calc(100vw - 10rem);
     padding: 0px 0rem;
     margin: 0.5rem 0;
@@ -1365,8 +1402,7 @@ footer p a {
     order: 0;
   }
   .cabinet_section .cabinet_container .cabinet_slide .cabinet_slide_texte {
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     width: 33%;
     padding: 0px 0rem;
     margin: 0.5rem 0;
@@ -1395,6 +1431,11 @@ footer p a {
 
 .material-symbols-rounded {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
+}
+
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
 }
 
 .parcours_section {
@@ -1532,8 +1573,7 @@ footer p a {
     font-size: 20px;
     margin: 0 0 1rem 0;
     width: 100%;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
   }
   .parcours_section .parcours_container .parcours_description .parcours_texte li {
     margin: 0 0 1rem 0;
@@ -1622,8 +1662,7 @@ footer p a {
     font-size: 20px;
     margin: 0 0 1rem 0;
     width: 100%;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
   }
   .parcours_section .parcours_container .parcours_description .parcours_texte li {
     margin: 0 0 1rem 0;
@@ -1682,6 +1721,11 @@ footer p a {
 
 .material-symbols-rounded {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
+}
+
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
 }
 
 .contact_section .contact_container {
@@ -1883,6 +1927,11 @@ footer p a {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 .mon-parcours_section h2 {
   margin: 1em auto 0.5em;
   padding: 0;
@@ -1926,8 +1975,7 @@ footer p a {
   font-weight: 300;
   text-align: left;
   line-height: 2.5em;
-  -webkit-hyphens: none;
-          hyphens: none;
+  hyphens: none;
 }
 .mon-parcours_section .mon-parcours_container {
   display: flex;
@@ -1983,8 +2031,7 @@ footer p a {
   margin: 0;
   color: #995c54;
   padding: 0 2rem 0 0;
-  -webkit-hyphens: none;
-          hyphens: none;
+  hyphens: none;
 }
 .mon-parcours_section .mon-parcours_container .mon-parcours_text-box .mon-parcours_text-box_titre ul {
   list-style-position: inside;
@@ -2005,8 +2052,7 @@ footer p a {
 .mon-parcours_section .mon-parcours_container .mon-parcours_text-box .mon-parcours_text-box_description {
   font-size: 16px;
   line-height: 1.5em;
-  -webkit-hyphens: auto;
-          hyphens: auto;
+  hyphens: auto;
   padding: 0 2em 1em 0;
   text-align: justify;
   color: #3f3f3f;
@@ -2094,8 +2140,7 @@ footer p a {
   }
   .mon-parcours_section .mon-parcours_container .mon-parcours_text-box .mon-parcours_text-box_description {
     font-size: 18px;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     padding: 0 2em 1em 0;
     text-align: justify;
     color: #3f3f3f;
@@ -2148,7 +2193,6 @@ footer p a {
     margin: 1em 0 0 0;
     padding: 0;
     line-height: 3.2em;
-    -webkit-hyphens: none;
     hyphens: none;
   }
   .mon-parcours_section .mon-parcours_container {
@@ -2223,8 +2267,7 @@ footer p a {
   }
   .mon-parcours_section .mon-parcours_container .mon-parcours_text-box .mon-parcours_text-box_description {
     font-size: 18px;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     padding: 0 0 0 2em;
     text-align: justify;
     color: #3f3f3f;
@@ -2252,6 +2295,11 @@ footer p a {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 .osteopathie_section h1 {
   font-size: 36px;
   text-transform: uppercase;
@@ -2273,8 +2321,7 @@ footer p a {
   display: flex;
   flex-wrap: wrap;
   flex-direction: column;
-  -webkit-hyphens: none;
-          hyphens: none;
+  hyphens: none;
   margin: 0;
   text-transform: uppercase;
   font-weight: 400;
@@ -2325,8 +2372,7 @@ footer p a {
 .osteopathie_section .osteopathie_container .osteopathie_text-box .osteopathie_text-box_description {
   font-size: 16px;
   padding: 0 1rem;
-  -webkit-hyphens: auto;
-          hyphens: auto;
+  hyphens: auto;
   text-align: justify;
   color: #3f3f3f;
 }
@@ -2364,8 +2410,7 @@ footer p a {
   }
   .osteopathie_section .osteopathie_container .osteopathie_text-box .osteopathie_text-box_titre {
     display: flex;
-    -webkit-hyphens: none;
-            hyphens: none;
+    hyphens: none;
     margin: 0;
     text-transform: uppercase;
     font-weight: 400;
@@ -2408,8 +2453,7 @@ footer p a {
   .osteopathie_section .osteopathie_container .osteopathie_text-box .osteopathie_text-box_description {
     font-size: 18px;
     padding: 0 1rem;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     text-align: justify;
     color: #3f3f3f;
   }
@@ -2445,8 +2489,7 @@ footer p a {
   }
   .osteopathie_section .osteopathie_container .osteopathie_text-box .osteopathie_text-box_titre {
     display: flex;
-    -webkit-hyphens: none;
-            hyphens: none;
+    hyphens: none;
     margin: 0;
     text-transform: uppercase;
     font-weight: 400;
@@ -2488,8 +2531,7 @@ footer p a {
   }
   .osteopathie_section .osteopathie_container .osteopathie_text-box .osteopathie_text-box_accordeon-item .osteopathie_text-box_description {
     font-size: 18px;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     text-align: justify;
     color: #3f3f3f;
     padding: 0 0 0 3.5em;
@@ -2517,6 +2559,11 @@ footer p a {
   font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 200, "opsz" 40;
 }
 
+.hero_title-search {
+  color: transparent;
+  font-size: 6px;
+}
+
 .consultation_section h1 {
   font-size: 36px;
   text-transform: uppercase;
@@ -2533,8 +2580,7 @@ footer p a {
 .consultation_section .consultation_container .consultation_text-box .consultation_text-box_titre {
   width: 100%;
   display: flex;
-  -webkit-hyphens: none;
-          hyphens: none;
+  hyphens: none;
   margin: 0;
   text-transform: uppercase;
   font-weight: 400;
@@ -2553,8 +2599,7 @@ footer p a {
 }
 .consultation_section .consultation_container .consultation_text-box .consultation_text-box_description {
   padding: 0 1rem;
-  -webkit-hyphens: auto;
-          hyphens: auto;
+  hyphens: auto;
   text-align: left;
   color: #3f3f3f;
 }
@@ -2562,8 +2607,7 @@ footer p a {
   text-align: left;
   font-size: 20px;
   color: #78443d;
-  -webkit-hyphens: none;
-          hyphens: none;
+  hyphens: none;
 }
 .consultation_section .consultation_container .consultation_text-box .consultation_text-box_description .consultation_text-box_img {
   border-radius: 12px;
@@ -2670,8 +2714,7 @@ footer p a {
   }
   .consultation_section .consultation_container .consultation_text-box .consultation_text-box_titre {
     display: flex;
-    -webkit-hyphens: none;
-            hyphens: none;
+    hyphens: none;
     margin: 0;
     text-transform: uppercase;
     font-weight: 400;
@@ -2689,8 +2732,7 @@ footer p a {
   }
   .consultation_section .consultation_container .consultation_text-box .consultation_text-box_description {
     padding: 0 1rem;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     text-align: left;
     color: #3f3f3f;
     display: flex;
@@ -2701,8 +2743,7 @@ footer p a {
     text-align: left;
     font-size: 20px;
     color: #78443d;
-    -webkit-hyphens: none;
-            hyphens: none;
+    hyphens: none;
     width: 100%;
     margin: 3rem 0 0.5rem 0;
   }
@@ -2813,8 +2854,7 @@ footer p a {
   }
   .consultation_section .consultation_container .consultation_text-box .consultation_text-box_titre {
     display: flex;
-    -webkit-hyphens: none;
-            hyphens: none;
+    hyphens: none;
     margin: 0;
     text-transform: uppercase;
     font-weight: 400;
@@ -2832,8 +2872,7 @@ footer p a {
   }
   .consultation_section .consultation_container .consultation_text-box .consultation_text-box_description {
     padding: 0 1rem;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
     text-align: left;
     color: #3f3f3f;
     display: flex;
@@ -2844,8 +2883,7 @@ footer p a {
     text-align: left;
     font-size: 20px;
     color: #78443d;
-    -webkit-hyphens: none;
-            hyphens: none;
+    hyphens: none;
     width: 100%;
     margin: 3rem 0 0.5rem 0;
   }
